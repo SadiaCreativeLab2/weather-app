@@ -1,0 +1,28 @@
+:root{--bg1:#4facfe;--bg2:#00c6fb;--card:rgba(255,255,255,.18);--text:#fff}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);
+  background:linear-gradient(160deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:24px;transition:background .5s}
+body[data-theme="rain"]{--bg1:#3a4a6b;--bg2:#6b7fa3}
+body[data-theme="clouds"]{--bg1:#7f8c9b;--bg2:#b5c0cc}
+body[data-theme="mist"]{--bg1:#8e9aa6;--bg2:#cfd6dc}
+body[data-theme="clear"]{--bg1:#f6a623;--bg2:#4facfe}
+.app{width:100%;max-width:460px;padding-top:6vh}
+h1{font-size:1.6rem;margin-bottom:18px;text-align:center}
+.search{display:flex;gap:8px;margin-bottom:18px}
+.search input{flex:1;padding:13px 16px;border:0;border-radius:12px;font-size:1rem;outline-offset:2px}
+.search button{padding:13px 20px;border:0;border-radius:12px;background:#0f1b2d;color:#fff;font-size:1rem;cursor:pointer}
+.search button:hover{background:#1d3150}
+.error{background:#ffe3e3;color:#a61e1e;padding:12px 16px;border-radius:12px;margin-bottom:16px}
+.loader{width:42px;height:42px;margin:24px auto;border:5px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.main-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;background:var(--card);padding:22px;border-radius:18px;backdrop-filter:blur(6px)}
+.emoji{font-size:3.2rem}
+.temp{font-size:2.6rem;font-weight:700}
+#condition{text-transform:capitalize;opacity:.9}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.stats article{background:var(--card);padding:16px 10px;border-radius:14px;text-align:center}
+.stats span{display:block;font-size:.8rem;opacity:.85;margin-bottom:6px}
+.stats strong{font-size:1.15rem}
+.hint{text-align:center;opacity:.9;margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:420px){.main-card{grid-template-columns:auto 1fr}.temp{grid-column:1/-1;text-align:center}}

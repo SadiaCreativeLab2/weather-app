@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="clear">
+  <main class="app">
+    <h1>Weather Forecast</h1>
+    <form id="search-form" class="search">
+      <input id="city-input" type="text" placeholder="Search a city, e.g. Peshawar" aria-label="City name" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="error" class="error" role="alert" hidden></p>
+    <div id="loader" class="loader" hidden aria-label="Loading"></div>
+
+    <section id="result" class="result" hidden>
+      <div class="main-card">
+        <div id="emoji" class="emoji"></div>
+        <div>
+          <h2 id="city"></h2>
+          <p id="condition"></p>
+        </div>
+        <div id="temp" class="temp"></div>
+      </div>
+      <div class="stats">
+        <article><span>Humidity</span><strong id="humidity"></strong></article>
+        <article><span>Wind</span><strong id="wind"></strong></article>
+        <article><span>Feels like</span><strong id="feels"></strong></article>
+      </div>
+    </section>
+    <p id="source" class="hint" hidden></p>
+    <p id="hint" class="hint">Type a city and press Enter or click Search.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
